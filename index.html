@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Encyclopédie juridique — Concours d'attaché de justice</title>
+<meta name="theme-color" content="#0d3b56">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--navy:#0d3b56;--steel:#155f86;--sand:#c9a227;--ink:#1b2733;--paper:#f7f5ef;--card:#ffffff;--muted:#6b7b88}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Naskh Arabic","Geeza Pro",sans-serif}
+body{padding-bottom:74px}
+header{background:var(--navy);color:#fff;padding:14px 16px 12px;position:sticky;top:0;z-index:20}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{font-size:15px;margin:0;font-weight:600;line-height:1.35}
+.sub{font-size:11px;color:#9fc3d6;margin-top:3px}
+.lang{display:flex;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden;flex:0 0 auto}
+.lang button{background:transparent;border:0;color:#cfe3ee;font-size:12px;padding:6px 11px;font-weight:600}
+.lang button.on{background:var(--sand);color:#1b2733}
+main{padding:14px 14px 24px;max-width:720px;margin:0 auto}
+.screen{display:none}
+.screen.on{display:block}
+.crumb{font-size:12px;color:var(--muted);margin:0 0 10px}
+h2{font-size:16px;margin:0 0 4px;color:var(--navy)}
+.lead{font-size:13px;color:var(--muted);margin:0 0 14px;line-height:1.5}
+svg.map{width:100%;height:auto;display:block;background:transparent}
+.node text{font-size:11px;fill:#fff;font-weight:600}
+.node .lbl{font-size:10px;fill:var(--ink);font-weight:500}
+.card{background:var(--card);border:1px solid #e3ded2;border-radius:14px;padding:14px;margin:0 0 12px;box-shadow:0 1px 2px rgba(13,59,86,.05)}
+.card h3{margin:0 0 6px;font-size:14px;color:var(--navy)}
+.card p{margin:0;font-size:13px;line-height:1.65}
+.ref{display:inline-block;margin-top:9px;font-size:11px;color:var(--steel);background:#eef4f8;border-radius:6px;padding:3px 8px}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:13px;font-size:14px;font-weight:600;background:var(--navy);color:#fff;margin-top:6px}
+.btn.ghost{background:transparent;color:var(--navy);border:1px solid #cfd8df}
+.btn:disabled{opacity:.45}
+.opt{display:block;width:100%;text-align:start;background:#fff;border:1px solid #dfe5ea;border-radius:12px;padding:12px;margin:8px 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
+.opt.ok{border-color:#2e7d5b;background:#e8f4ee}
+.opt.ko{border-color:#b23b3b;background:#fbeaea}
+.qnum{font-size:11px;color:var(--muted);letter-spacing:.04em}
+.bar{height:8px;background:#e6e1d5;border-radius:6px;overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--steel);width:0}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e3ded2;display:flex;z-index:30;padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{flex:1;background:none;border:0;padding:10px 4px 12px;font-size:11px;color:var(--muted);font-weight:600}
+.tabs button.on{color:var(--navy)}
+.tabs span{display:block;font-size:17px;line-height:1.3}
+.pill{display:inline-block;font-size:11px;background:#f1ede2;color:#6b5a1f;border-radius:20px;padding:3px 9px;margin:0 6px 6px 0}
+.center{text-align:center}
+.big{font-size:30px;font-weight:700;color:var(--navy);margin:6px 0 2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:#fff;border:1px solid #e3ded2;border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:20px;color:var(--navy)}
+.stat span{font-size:11px;color:var(--muted)}
+.flip{perspective:900px}
+.flip .inner{transition:transform .5s;transform-style:preserve-3d;position:relative}
+.flip.back .inner{transform:rotateY(180deg)}
+.face{backface-visibility:hidden}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg);display:flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;border-radius:14px;padding:14px;font-size:13px;text-align:center}
+[dir=rtl] .opt{text-align:right}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div>
+      <h1 id="appTitle">Encyclopédie juridique visuelle</h1>
+      <div class="sub" id="appSub">Concours d'attaché de justice · Maroc</div>
+    </div>
+    <div class="lang">
+      <button id="btnAr" onclick="setLang('ar')">ع</button>
+      <button id="btnFr" onclick="setLang('fr')">FR</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="s-map" class="screen on">
+    <p class="crumb" id="crumbMap"></p>
+    <svg class="map" viewBox="0 0 700 660" id="mindmap"></svg>
+    <p class="lead" id="mapHint" style="text-align:center"></p>
+  </section>
+
+  <section id="s-unit" class="screen">
+    <p class="crumb" id="crumbUnit"></p>
+    <h2 id="unitTitle"></h2>
+    <div class="bar"><i id="unitBar"></i></div>
+    <div id="cards"></div>
+    <button class="btn" id="toQuiz"></button>
+    <button class="btn ghost" onclick="go('map')" data-back></button>
+  </section>
+
+  <section id="s-quiz" class="screen">
+    <p class="crumb" id="crumbQuiz"></p>
+    <h2 id="quizTitle"></h2>
+    <div class="bar"><i id="quizBar"></i></div>
+    <div id="qbox"></div>
+    <div id="qfeed"></div>
+    <button class="btn" id="qnext"></button>
+    <button class="btn ghost" onclick="go('unit')" id="qback"></button>
+  </section>
+
+  <section id="s-stats" class="screen">
+    <p class="crumb" id="crumbStats"></p>
+    <h2 id="statsTitle"></h2>
+    <div class="grid2">
+      <div class="stat"><b id="statXp">0</b><span id="lblXp"></span></div>
+      <div class="stat"><b id="statUnits">0</b><span id="lblUnits"></span></div>
+      <div class="stat"><b id="statScore">0%</b><span id="lblScore"></span></div>
+      <div class="stat"><b id="statStreak">0</b><span id="lblStreak"></span></div>
+    </div>
+    <div id="badges" style="margin-top:14px"></div>
+    <button class="btn ghost" id="resetBtn" style="margin-top:18px"></button>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-tab="map" class="on" onclick="go('map')"><span>◎</span><i id="tabMap"></i></button>
+  <button data-tab="unit" onclick="go('unit')"><span>▤</span><i id="tabCards"></i></button>
+  <button data-tab="quiz" onclick="go('quiz')"><span>✓</span><i id="tabQuiz"></i></button>
+  <button data-tab="stats" onclick="go('stats')"><span>★</span><i id="tabStats"></i></button>
+</nav>
+
+<script src="data.js"></script>
+<script>
+const LS='encyclo_v1';
+let S=JSON.parse(localStorage.getItem(LS)||'{"lang":"fr","done":{},"scores":{},"xp":0,"last":null}');
+let lang=S.lang||'fr', curUnit=1, qi=0, answers=[], locked=false;
+const T={
+ fr:{appTitle:"Encyclopédie juridique visuelle",appSub:"Concours d'attaché de justice · Maroc",
+   map:"Carte des dix unités",hint:"Touchez une unité pour ouvrir ses fiches, puis passez le quiz pour la valider.",
+   cards:"Fiches",quiz:"Quiz",stats:"Progrès",start:"Commencer le quiz",back:"Retour à la carte",
+   next:"Question suivante",finish:"Voir le résultat",retry:"Refaire le quiz",backUnit:"Retour aux fiches",
+   good:"Bonne réponse",bad:"Réponse incorrecte",passed:"Unité validée",failed:"Score insuffisant : 75 % requis",
+   xp:"Points",units:"Unités validées",score:"Moyenne",streak:"Jours d'affilée",
+   reset:"Réinitialiser ma progression",badges:"Badges",choose:"Choisir une réponse",
+   q:"Question",of:"sur",locked:"Terminez d'abord les unités précédentes.",unlocked:"Débloquée",
+   resume:"Reprendre",done:"Validée"},
+ ar:{appTitle:"الموسوعة القانونية المرئية",appSub:"مباراة الملحقين القضائيين · المغرب",
+   map:"خريطة الوحدات العشر",hint:"اختر وحدة لقراءة بطاقاتها، ثم اجتز الاختبار لاعتمادها.",
+   cards:"البطاقات",quiz:"الاختبار",stats:"التقدم",start:"ابدأ الاختبار",back:"العودة إلى الخريطة",
+   next:"السؤال التالي",finish:"عرض النتيجة",retry:"إعادة الاختبار",backUnit:"العودة إلى البطاقات",
+   good:"جواب صحيح",bad:"جواب خاطئ",passed:"تم اعتماد الوحدة",failed:"النقطة غير كافية: 75٪ مطلوبة",
+   xp:"النقط",units:"وحدات معتمدة",score:"المعدل",streak:"أيام متتالية",
+   reset:"حذف تقدمي",badges:"الأوسمة",choose:"اختر جوابا",
+   q:"السؤال",of:"من",locked:"أتمم الوحدات السابقة أولا.",unlocked:"متاحة",
+   resume:"متابعة",done:"معتمدة"}
+};
+function t(k){return T[lang][k]}
+function save(){localStorage.setItem(LS,JSON.stringify(S))}
+function setLang(l){lang=l;S.lang=l;save();document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');renderAll()}
+function go(s){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('on'));
+  document.getElementById('s-'+s).classList.add('on');
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===s));
+  if(s==='unit')renderUnit(); if(s==='quiz')renderQuiz(); if(s==='stats')renderStats(); window.scrollTo({top:0})}
+function unitById(id){return UNITS.find(u=>u.id===id)}
+function isUnlocked(id){return id===1||!!S.done[id-1]}
+function localize(o){return o[lang]||o.fr}
+function renderAll(){document.getElementById('appTitle').textContent=t('appTitle');
+  document.getElementById('appSub').textContent=t('appSub');
+  document.getElementById('btnAr').classList.toggle('on',lang==='ar');
+  document.getElementById('btnFr').classList.toggle('on',lang==='fr');
+  document.getElementById('tabMap').textContent=t('map');document.getElementById('tabCards').textContent=t('cards');
+  document.getElementById('tabQuiz').textContent=t('quiz');document.getElementById('tabStats').textContent=t('stats');
+  document.getElementById('crumbMap').textContent=t('map');document.getElementById('mapHint').textContent=t('hint');
+  document.getElementById('qback').textContent=t('backUnit');
+  document.getElementById('resetBtn').textContent=t('reset');
+  document.getElementById('lblXp').textContent=t('xp');document.getElementById('lblUnits').textContent=t('units');
+  document.getElementById('lblScore').textContent=t('score');document.getElementById('lblStreak').textContent=t('streak');
+  document.getElementById('statsTitle').textContent=t('stats');document.getElementById('crumbStats').textContent=t('stats');
+  document.querySelectorAll('[data-back]').forEach(b=>b.textContent=t('back'));
+  drawMap();renderUnit();renderStats();
+}
+function drawMap(){
+  const svg=document.getElementById('mindmap');const cx=350,cy=330,R=236;
+  let h='';
+  h+='<circle cx="'+cx+'" cy="'+cy+'" r="86" fill="#0d3b56"/>';
+  h+='<text x="'+cx+'" y="'+(cy-6)+'" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">'+ (lang==='ar'?'دليل المراجعة':'Guide de révision') +'</text>';
+  h+='<text x="'+cx+'" y="'+(cy+15)+'" text-anchor="middle" fill="#9fc3d6" font-size="11">'+(lang==='ar'?'9 فصول · 119 صفحة':'9 chapitres · 119 pages')+'</text>';
+  UNITS.forEach((u,i)=>{
+    const a=(-90+i*36)*Math.PI/180;const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+    const done=!!S.done[u.id];const lock=!isUnlocked(u.id);
+    h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="#9db6c6" stroke-width="1.4"/>';
+    h+='<g class="node" style="cursor:pointer" onclick="'+(lock?'':('openUnit('+u.id+')'))+'">';
+    h+='<circle cx="'+x+'" cy="'+y+'" r="25" fill="'+(done?'#2e7d5b':(lock?'#b9c3ca':'#155f86'))+'"/>';
+    h+='<text x="'+x+'" y="'+(y+4)+'" text-anchor="middle">'+(done?'✓':(lock?'🔒':u.id))+'</text>';
+    h+='<text class="lbl" x="'+x+'" y="'+(y+40)+'" text-anchor="middle">'+localize(u).short+'</text>';
+    h+='</g>';
+  });
+  svg.innerHTML=h;
+}
+function openUnit(id){if(!isUnlocked(id))return;curUnit=id;go('unit')}
+function renderUnit(){
+  const u=unitById(curUnit||1);if(!u)return;const L=localize(u);
+  document.getElementById('crumbUnit').textContent=(lang==='ar'?'الوحدة ':'Unité ')+u.id+' / '+UNITS.length;
+  document.getElementById('unitTitle').textContent=L.title;
+  document.getElementById('unitBar').style.width=(S.done[u.id]?100:0)+'%';
+  document.getElementById('cards').innerHTML=L.cards.map(c=>
+    '<div class="card"><h3>'+c.t+'</h3><p>'+c.b+'</p>'+(c.r?'<span class="ref">'+c.r+'</span>':'')+'</div>').join('');
+  document.getElementById('toQuiz').textContent=S.done[u.id]?t('retry'):t('start');
+  document.getElementById('toQuiz').onclick=()=>{if(S.done[u.id]){delete S.done[u.id];save()}go('quiz')};
+}
+function renderQuiz(){
+  const u=unitById(curUnit||1);const L=localize(u);
+  document.getElementById('crumbQuiz').textContent=(lang==='ar'?'اختبار الوحدة ':'Quiz de l’unité ')+u.id;
+  document.getElementById('quizTitle').textContent=L.title;
+  if(qi>=L.quiz.length){return renderResult(u,L)}
+  const q=L.quiz[qi];locked=false;
+  document.getElementById('quizBar').style.width=(qi/L.quiz.length*100)+'%';
+  let h='<p class="qnum">'+t('q')+' '+(qi+1)+' '+t('of')+' '+L.quiz.length+'</p><div class="card"><h3>'+q.q+'</h3></div>';
+  q.o.forEach((o,i)=>{h+='<button class="opt" onclick="answer('+i+')">'+o+'</button>'});
+  document.getElementById('qbox').innerHTML=h;
+  document.getElementById('qfeed').innerHTML='';
+  document.getElementById('qnext').textContent=t('next');
+  document.getElementById('qnext').onclick=()=>{if(!locked)return;qi++;renderQuiz()};
+}
+function answer(i){
+  if(locked)return;locked=true;const L=localize(unitById(curUnit));const q=L.quiz[qi];
+  const btns=document.querySelectorAll('#qbox .opt');
+  btns[q.a].classList.add('ok');if(i!==q.a)btns[i].classList.add('ko');
+  document.getElementById('qfeed').innerHTML='<div class="card"><p>'+(i===q.a?t('good'):t('bad'))+(q.e?(' — '+q.e):'')+'</p></div>';
+  answers.push(i===q.a);S.xp+=i===q.a?10:0;save();
+}
+function renderResult(u,L){
+  const ok=answers.filter(Boolean).length;const pct=Math.round(ok/answers.length*100);
+  const pass=pct>=75;S.scores[u.id]=Math.max(S.scores[u.id]||0,pct);
+  if(pass){S.done[u.id]=true;S.xp+=25}
+  S.last=new Date().toISOString().slice(0,10);save();
+  document.getElementById('quizBar').style.width='100%';
+  document.getElementById('qbox').innerHTML='<div class="card center"><div class="big">'+pct+'%</div><p>'+(pass?t('passed'):t('failed'))+'</p></div>';
+  document.getElementById('qfeed').innerHTML='';
+  const n=document.getElementById('qnext');n.textContent=pass?t('back'):t('retry');
+  n.onclick=()=>{if(pass){qi=0;answers=[];go('map')}else{qi=0;answers=[];renderQuiz()}};
+}
+function renderStats(){
+  const done=Object.keys(S.done).length;
+  const sc=Object.values(S.scores);const avg=sc.length?Math.round(sc.reduce((a,b)=>a+b,0)/sc.length):0;
+  document.getElementById('statXp').textContent=S.xp;
+  document.getElementById('statUnits').textContent=done+'/'+UNITS.length;
+  document.getElementById('statScore').textContent=avg+'%';
+  document.getElementById('statStreak').textContent=S.streak||0;
+  document.getElementById('badges').innerHTML='<p class="crumb">'+t('badges')+'</p>'+
+    (done>=1?'<span class="pill">'+t('badges')+' 1</span>':'')+
+    (done>=5?'<span class="pill">50%</span>':'')+
+    (done>=10?'<span class="pill">100%</span>':'');
+}
+document.getElementById('resetBtn').onclick=()=>{if(confirm(t('reset')+' ?')){S={lang:S.lang,done:{},scores:{},xp:0,last:null};save();renderAll();go('map')}};
+setLang(S.lang||'fr');
+</script>
+</body>
+</html>
