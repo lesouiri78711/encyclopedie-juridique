@@ -22,6 +22,222 @@ const CASES = {
       ],
       open: { q: "حرّر التأهيل: من يسأل عن الأصيص، وعلى أي أساس ؟", a: "المكتري الذي وضع الأصيص ويسيطر عليه هو الحارس بمفهوم الفصل 88: الحراسة سلطة فعلية قوامها الاستعمال والتوجيه والرقابة، ولا تتطابق بالضرورة مع الملكية. ومسؤوليته قائمة على أساس الفصلين 77 و78: الفعل وعدم المشروعية والضرر والعلاقة السببية متوفرة، والبند التعاقدي عديم الأثر في مواجهة الضحية." }
     }
+  },
+  2: {
+    fr: {
+      title: "Cas pratique — La riposte du gardien",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un gardien de nuit surprend un homme en train de forcer la porte d'un magasin. Il le maîtrise au sol, puis lui porte deux coups alors que l'homme ne menace plus personne et cherche à fuir. Le parquet est saisi.",
+      quiz: [
+        { q: "Quels sont les trois éléments de l'infraction ?", o: ["Légal, matériel, moral", "Légal, intentionnel, contractuel", "Matériel, financier, moral", "Légal, matériel, administratif"], a: 0, e: "Aucune infraction sans texte, sans acte matériel et sans élément moral." },
+        { q: "Le complice qui aide sans accomplir les actes est-il punissable ?", o: ["Non, seul l'auteur répond", "Oui, la complicité est punissable", "Seulement s'il est fonctionnaire", "Seulement si l'auteur est arrêté"], a: 1, e: "Le complice aide, facilite ou incite : il répond comme auteur." }
+      ],
+      open: { q: "Qualifiez les faits et discutez la cause de justification invoquée.", a: "Les trois éléments sont réunis pour l'introduction dans le local : un texte réprime l'atteinte aux biens, l'acte matériel est constaté, l'élément moral résulte du forçage volontaire de la porte. Pour les coups, la légitime défense est une cause de justification : elle suppose une riposte nécessaire et proportionnée, au moment de l'agression. Les deux coups portés alors que l'homme ne menaçait plus et cherchait à fuir sortent de cette justification et peuvent engager la responsabilité du gardien, sans préjudice de la légitime défense pour la maîtrise initiale." }
+    },
+    ar: {
+      title: "حالة عملية — ردّ فعل الحارس",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "فاجأ حارس ليلي رجلاً يحاول كسر باب متجر. أوقعه أرضاً، ثم سدّد إليه ضربتين بعد أن توقف عن تهديد أي شخص وحاول الفرار. وأُبلغت النيابة العامة.",
+      quiz: [
+        { q: "ما العناصر الثلاثة للجريمة ؟", o: ["شرعي، مادي، معنوي", "شرعي، قصدي، تعاقدي", "مادي، مالي، معنوي", "شرعي، مادي، إداري"], a: 0, e: "لا جريمة بلا نص، ولا بلا فعل مادي، ولا بلا عنصر معنوي." },
+        { q: "هل يُعاقب المساهم الذي يساعد دون أن ينفذ الأفعال ؟", o: ["لا، الفاعل وحده مسؤول", "نعم، المساهمة يعاقب عليها", "فقط إذا كان موظفاً", "فقط إذا ألقي القبض على الفاعل"], a: 1, e: "المساهم يساعد أو يسهّل أو يحرض، ويُسأل كفاعل." }
+      ],
+      open: { q: "أعط التأهيل القانوني للوقائع، وناقش سبب التبرير المتمسك به.", a: "تتوفر العناصر الثلاثة في محاولة دخول المحل: نص يعاقب على المساس بالأموال، وفعل مادي ثابت، وعنصر معنوي يتمثل في كسر الباب عمداً. أما الضرب، فالدفاع الشرعي سبب تبرير، ويقتضي رداً ضرورياً ومتناسباً في وقت الاعتداء. والضربتان بعد انتهاء التهديد ومحاولة الفرار تخرجان عن نطاق الدفاع الشرعي، وقد ترتبان مسؤولية الحارس، دون مساس بالدفاع الشرعي في الإيقاف الأول." }
+    }
+  },
+  3: {
+    fr: {
+      title: "Cas pratique — L'enveloppe du caissier",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un client remet au caissier une enveloppe contenant de l'argent pour la déposer en caisse. Le caissier la glisse dans sa poche et disparaît. Dans un autre dossier, un passant arrache un sac à une femme et s'enfuit.",
+      quiz: [
+        { q: "Lequel des deux faits constitue un vol ?", o: ["L'enveloppe du caissier", "L'arrachage du sac", "Les deux", "Aucun des deux"], a: 1, e: "Le vol suppose une soustraction ; l'enveloppe suppose une remise préalable." },
+        { q: "L'abus de confiance suppose :", o: ["Une remise préalable et volontaire", "Une effraction", "Un attroupement", "Une menace physique"], a: 0, e: "La remise volontaire distingue l'abus de confiance du vol." }
+      ],
+      open: { q: "Qualifiez chacun des deux faits et justifiez la distinction.", a: "Pour l'arrachage du sac, les éléments du vol sont réunis : soustraction frauduleuse de la chose d'autrui, sans remise préalable. Pour l'enveloppe, le client l'a remise volontairement au caissier : le fait est un abus de confiance, caractérisé par le détournement d'une chose remise à titre précaire. La distinction tient à la remise : absence de remise pour le vol, remise préalable pour l'abus de confiance." }
+    },
+    ar: {
+      title: "حالة عملية — ظرف الصندوق",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "سلّم زبون إلى أمين الصندوق ظرفاً فيه مال ليودعه في الصندوق، فوضعه في جيبه واختفى. وفي ملف آخر، خطف عابر حقيبة من امرأة ولاذ بالفرار.",
+      quiz: [
+        { q: "أي الواقعتين تُعدّ سرقة ؟", o: ["ظرف أمين الصندوق", "خطف الحقيبة", "كلتاهما", "لا واحدة منهما"], a: 1, e: "السرقة تقتضي انتزاع الشيء؛ والظرف يقتضي تسليماً مسبقاً." },
+        { q: "خيانة الأمانة تقتضي :", o: ["تسليماً مسبقاً واختيارياً", "كسر باب", "تجمعاً", "تهديداً بدنياً"], a: 0, e: "التسليم الاختياري هو ما يميز خيانة الأمانة عن السرقة." }
+      ],
+      open: { q: "أعط التأهيل لكل واقعة وبيّن أساس التمييز.", a: "في خطف الحقيبة تتوفر عناصر السرقة: انتزاع مال الغير بنية التملك دون تسليم مسبق. أما الظرف فقد سلّمه الزبون طوعاً إلى أمين الصندوق، فالفعل خيانة أمانة، تقوم على تبديد شيء سُلّم على سبيل الأمانة. والتمييز يقوم على التسليم: انعدامه في السرقة، ووجوده المسبق في خيانة الأمانة." }
+    }
+  },
+  4: {
+    fr: {
+      title: "Cas pratique — La plainte et l'enquête",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Une femme dépose plainte après des violences. Les enquêteurs, sous la direction du parquet, constatent les lésions et recueillent les témoignages. La victime veut aussi obtenir réparation de son préjudice.",
+      quiz: [
+        { q: "Qui met en mouvement l'action publique ?", o: ["La victime seule", "Le ministère public", "La police judiciaire", "Le juge d'instruction seul"], a: 1, e: "L'action publique est mise en mouvement par le ministère public ; la victime peut se constituer partie civile." },
+        { q: "La loi 03.23, qui modifie la loi 22.01, est en vigueur depuis :", o: ["Le 8 décembre 2025", "Le 3 février 2004", "Le 1er janvier 2026", "Le 8 septembre 2024"], a: 0, e: "Publiée au Bulletin officiel le 8 septembre 2025, en vigueur le 8 décembre 2025." }
+      ],
+      open: { q: "Décrivez le rôle de chaque acteur et la voie ouverte à la victime.", a: "La police judiciaire agit sous la direction du parquet : elle constate les infractions et rassemble les preuves, sans se substituer au ministère public. Celui-ci apprécie la suite à donner et met en mouvement l'action publique. La victime, elle, peut se constituer partie civile pour demander réparation de son préjudice devant la juridiction saisie." }
+    },
+    ar: {
+      title: "حالة عملية — الشكاية والبحث",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "تقدّمت امرأة بشكاية بعد تعرضها للعنف. وأثبت رجال البحث، تحت إشراف النيابة العامة، الإصابات وجمعوا الشهادات. وتريد الضحية أيضاً التعويض عن ضررها.",
+      quiz: [
+        { q: "من يحرّك الدعوى العمومية ؟", o: ["الضحية وحدها", "النيابة العامة", "الشرطة القضائية", "قاضي التحقيق وحده"], a: 1, e: "النيابة العامة تحرّك الدعوى العمومية، وللضحية أن تنتصب طرفاً مدنياً." },
+        { q: "القانون 03.23 المغير للقانون 22.01 ساري من :", o: ["8 دجنبر 2025", "3 فبراير 2004", "1 يناير 2026", "8 شتنبر 2024"], a: 0, e: "نُشر في الجريدة الرسمية في 8 شتنبر 2025، وسارٍ من 8 دجنبر 2025." }
+      ],
+      open: { q: "بيّن دور كل متدخل والطريق المتاح للضحية.", a: "تعمل الشرطة القضائية تحت إشراف النيابة العامة: تثبت الجرائم وتجمع الأدلة دون أن تحل محل النيابة. والنيابة تقدّر المآل وتحرّك الدعوى العمومية. أما الضحية فيمكنها الانتصاب طرفاً مدنياً للمطالبة بالتعويض عن ضررها أمام الجهة القضائية المختصة." }
+    }
+  },
+  5: {
+    fr: {
+      title: "Cas pratique — L'accident et l'assureur",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un conducteur assuré au tiers provoque un accident et blesse un piéton. En vérifiant le dossier, l'assureur découvre que l'assuré avait omis de déclarer une suspension de permis. Un second accident, la même semaine, est causé par un véhicule non assuré dont le conducteur a pris la fuite.",
+      quiz: [
+        { q: "La victime peut-elle agir directement contre l'assureur ?", o: ["Non, seulement contre le conducteur", "Oui, dans les limites du contrat", "Seulement après jugement définitif", "Seulement si elle est assurée"], a: 1, e: "L'action directe permet à la victime d'agir contre l'assureur, dans les limites du contrat." },
+        { q: "Une déclaration inexacte du risque peut :", o: ["Réduire ou annuler la garantie", "Être sans effet", "Doubler la prime seulement", "Être corrigée d'office"], a: 0, e: "L'assuré doit déclarer sincèrement le risque." }
+      ],
+      open: { q: "Indiquez les recours des deux victimes.", a: "La première victime dispose d'une action directe contre l'assureur, dans les limites du contrat. La déclaration inexacte du risque oppose l'assureur à son assuré : elle peut réduire ou annuler la garantie, mais ne prive pas la victime de son action directe dans les limites prévues. Pour le second accident, l'auteur est inconnu et le véhicule non assuré : le fonds de garantie indemnise la victime." }
+    },
+    ar: {
+      title: "حالة عملية — الحادثة والمؤمّن",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "تسبب سائق مؤمّن بتأمين المسؤولية المدنية في حادثة أُصيب فيها أحد المارة. وبمراجعة الملف، تبيّن للمؤمّن أن المؤمّن له لم يصرّح بتوقيف رخصة السياقة. وفي الأسبوع نفسه، وقعت حادثة أخرى بسيارة غير مؤمّنة فرّ سائقها.",
+      quiz: [
+        { q: "هل يمكن للضحية أن ترجع مباشرة على المؤمّن ؟", o: ["لا، على السائق فقط", "نعم، في حدود العقد", "فقط بعد حكم نهائي", "فقط إذا كانت مؤمّنة"], a: 1, e: "الدعوى المباشرة تتيح للضحية الرجوع على المؤمّن في حدود العقد." },
+        { q: "التصريح غير الصحيح بالخطر قد :", o: ["يقلّص الضمان أو يبطله", "لا أثر له", "يضاعف القسط فقط", "يُصحح تلقائياً"], a: 0, e: "على المؤمّن له أن يصرّح بالخطر بصدق." }
+      ],
+      open: { q: "بيّن سبل رجوع الضحيتين.", a: "للضحية الأولى دعوى مباشرة ضد المؤمّن في حدود العقد. والتصريح غير الصحيح بالخطر مسألة بين المؤمّن والمؤمّن له: قد يقلّص الضمان أو يبطله، دون أن يسلب الضحية دعواها المباشرة في الحدود المقررة. أما الحادثة الثانية، فالفاعل مجهول والسيارة غير مؤمّنة، ومن ثمة يعوّض الصندوق الخاص بالضحايا." }
+    }
+  },
+  6: {
+    fr: {
+      title: "Cas pratique — Le fonds cédé",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un commerçant cède son fonds : matériel, enseigne, bail et clientèle. Le repreneur poursuit l'activité sous la même enseigne. Six mois plus tard, des créanciers réclament des factures impayées et le repreneur cesse tout paiement.",
+      quiz: [
+        { q: "Qu'est-ce qui caractérise le commerçant ?", o: ["Des actes de commerce habituels, en son nom et pour son compte", "La possession d'un local", "L'inscription à la taxe professionnelle", "Un contrat de travail"], a: 0, e: "Le commerçant exerce des actes de commerce à titre habituel, en son nom et pour son compte." },
+        { q: "Le fonds de commerce comprend :", o: ["Des éléments corporels et incorporels", "Uniquement le matériel", "Uniquement la clientèle", "Uniquement le bail"], a: 0, e: "Clientèle, enseigne, bail, matériel : le fonds mêle corporel et incorporel." }
+      ],
+      open: { q: "Qualifiez la situation et indiquez l'ordre des procédures applicables.", a: "Le repreneur est commerçant : il accomplit des actes de commerce à titre habituel, en son nom et pour son compte, et le fonds cédé comprend des éléments corporels et incorporels, dont la clientèle et l'enseigne. Devant la cessation des paiements, l'ordre est celui de la prévention d'abord, puis du redressement, et de la liquidation seulement si le redressement est impossible." }
+    },
+    ar: {
+      title: "حالة عملية — المتجر المحال",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "أحال تاجر متجره: العتاد والاسم التجاري والكراء والزبناء. وواصل المحال إليه النشاط تحت الاسم نفسه. وبعد ستة أشهر، طالب دائنون بفواتير غير مؤداة، ثم توقف المحال إليه عن كل أداء.",
+      quiz: [
+        { q: "ما الذي يُميّز التاجر ؟", o: ["ممارسة أعمال تجارية على سبيل الاعتياد باسمه ولحسابه", "حيازة محل", "التسجيل في الضريبة المهنية", "عقد شغل"], a: 0, e: "التاجر يمارس أعمالاً تجارية على سبيل الاعتياد، باسمه ولحسابه." },
+        { q: "المتجر التجاري يشمل :", o: ["عناصر مادية ومعنوية", "العتاد فقط", "الزبناء فقط", "الكراء فقط"], a: 0, e: "الزبناء والاسم التجاري والكراء والعتاد: المتجر مزيج من المادي والمعنوي." }
+      ],
+      open: { q: "أعط التأهيل القانوني وبيّن ترتيب المساطر المطبقة.", a: "المحال إليه تاجر: يمارس أعمالاً تجارية على سبيل الاعتياد باسمه ولحسابه، والمتجر المحال يشمل عناصر مادية ومعنوية، منها الزبناء والاسم التجاري. وأمام توقف الأداء، الترتيب هو الوقاية أولاً، ثم التسوية، ولا يُقضى بالتصفية إلا إذا تعذرت التسوية." }
+    }
+  },
+  7: {
+    fr: {
+      title: "Cas pratique — La pension impayée",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Après un divorce, la garde de deux enfants est confiée à la mère. Le père, qui vit à l'étranger, cesse de verser la pension alimentaire pendant huit mois, tout en refusant de communiquer ses revenus.",
+      quiz: [
+        { q: "Quel texte régit le Code de la famille ?", o: ["La loi 70.03, promulguée par dahir du 3 février 2004", "La loi 65.99", "La loi 17.99", "La loi 100.13"], a: 0, e: "Le Code de la famille est la loi 70.03, promulguée par dahir du 3 février 2004." },
+        { q: "Quels sont les effets du divorce à l'égard des enfants ?", o: ["Filiation, garde, pension alimentaire, logement", "Uniquement la pension", "Uniquement la garde", "Aucun effet patrimonial"], a: 0, e: "Le divorce organise la filiation, la garde, la pension et le logement." }
+      ],
+      open: { q: "Quels sont les droits des enfants et sur quel fondement ?", a: "Le divorce ne fait pas disparaître les obligations des parents. La garde est confiée à la mère, mais la filiation subsiste et le père reste tenu de la pension alimentaire et des charges du logement. Le refus de payer huit mois durant, comme le refus de déclarer ses revenus, contrarie l'exécution de ces obligations et peut être porté devant la juridiction compétente." }
+    },
+    ar: {
+      title: "حالة عملية — النفقة غير المؤداة",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "بعد الطلاق، أُسندت حضانة طفلين إلى الأم. وتوقف الأب المقيم بالخارج عن أداء النفقة ثمانية أشهر، مع رفضه التصريح بمداخيله.",
+      quiz: [
+        { q: "أي نص ينظم مدونة الأسرة ؟", o: ["القانون 70.03 الصادر بظهير 3 فبراير 2004", "القانون 65.99", "القانون 17.99", "القانون 100.13"], a: 0, e: "مدونة الأسرة هي القانون 70.03 الصادر بظهير 3 فبراير 2004." },
+        { q: "ما آثار الطلاق بالنسبة للأطفال ؟", o: ["النسب، الحضانة، النفقة، السكن", "النفقة فقط", "الحضانة فقط", "لا أثر مالي"], a: 0, e: "الطلاق ينظم النسب والحضانة والنفقة والسكن." }
+      ],
+      open: { q: "ما حقوق الأطفال وعلى أي أساس ؟", a: "الطلاق لا يُنهي واجبات الأبوين. الحضانة أُسندت إلى الأم، لكن النسب قائم، والأب ملزم بالنفقة وبمصاريف السكن. والامتناع عن الأداء ثمانية أشهر، كالامتناع عن التصريح بالمداخيل، يعرقل تنفيذ هذه الواجبات ويمكن عرضه على الجهة القضائية المختصة." }
+    }
+  },
+  8: {
+    fr: {
+      title: "Cas pratique — Le renvoi verbal",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un salarié de six ans d'ancienneté est renvoyé verbalement à la fin d'une dispute, sans lettre, sans délai et sans procédure. Son contrat n'avait jamais été écrit.",
+      quiz: [
+        { q: "Quel texte régit les relations de travail ?", o: ["La loi 65.99", "La loi 70.03", "La loi 17.99", "La loi 03.23"], a: 0, e: "Le Code du travail est la loi 65.99." },
+        { q: "Un licenciement abusif ouvre droit à :", o: ["Une indemnité et des dommages et intérêts", "Un simple certificat de travail", "Rien, si le salaire est payé", "Une prime de départ facultative"], a: 0, e: "Le licenciement abusif ouvre droit à indemnité et dommages et intérêts." }
+      ],
+      open: { q: "Qualifiez la rupture et indiquez ce que le salarié peut demander.", a: "Le renvoi verbal, sans lettre ni procédure, ne repose sur aucun motif établi : la rupture est abusive. L'absence de contrat écrit ne prive pas le salarié de ses droits, l'ancienneté de six ans étant établie par les faits. Il peut demander l'indemnité de licenciement et des dommages et intérêts en réparation du préjudice subi." }
+    },
+    ar: {
+      title: "حالة عملية — الطرد الشفهي",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "طُرد أجير بعد ست سنوات من الأقدمية شفهياً في نهاية خلاف، دون رسالة ولا أجل ولا مسطرة. ولم يكن عقد شغله مكتوباً قط.",
+      quiz: [
+        { q: "أي نص ينظم علاقات الشغل ؟", o: ["القانون 65.99", "القانون 70.03", "القانون 17.99", "القانون 03.23"], a: 0, e: "مدونة الشغل هي القانون 65.99." },
+        { q: "الطرد التعسفي يفتح الحق في :", o: ["تعويض ودرجات الضرر", "شهادة عمل فقط", "لا شيء إذا أُدّي الأجر", "منحة اختيارية"], a: 0, e: "الطرد التعسفي يفتح الحق في التعويض ودرجات الضرر." }
+      ],
+      open: { q: "أعط التأهيل القانوني للانفصال وبيّن ما يمكن للأجير المطالبة به.", a: "الطرد الشفهي، دون رسالة ولا مسطرة، لا يقوم على سبب ثابت: الانفصال تعسفي. وغياب العقد المكتوب لا يسلب الأجير حقوقه، إذ تُثبت الأقدمية البالغة ست سنوات بالوقائع. وله أن يطالب بتعويض الطرد وبدرجات الضرر جبراً لما لحقه." }
+    }
+  },
+  9: {
+    fr: {
+      title: "Cas pratique — Le justiciable sans ressources",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "Un litige civil est jugé en première instance. La partie qui perd veut interjeter appel. L'autre partie, sans ressources, demande l'aide juridictionnelle pour se défendre.",
+      quiz: [
+        { q: "Quel est l'ordre des juridictions ?", o: ["Tribunal de première instance, cour d'appel, Cour de cassation", "Cour d'appel, tribunal, cassation", "Cassation, appel, première instance", "Tribunal, cassation, appel"], a: 0, e: "Première instance, puis appel, puis cassation." },
+        { q: "L'aide juridictionnelle est accordée :", o: ["Aux personnes dont les ressources sont insuffisantes", "À tous les justiciables", "Aux seules sociétés", "Aux fonctionnaires seulement"], a: 0, e: "Elle vise ceux dont les ressources sont insuffisantes." }
+      ],
+      open: { q: "Décrivez le parcours procédural et le rôle du Conseil supérieur du pouvoir judiciaire.", a: "Le jugement est rendu par le tribunal de première instance ; la partie perdante peut interjeter appel devant la cour d'appel, la Cour de cassation ne statuant qu'en droit. La partie sans ressources peut demander l'aide juridictionnelle. Le Conseil supérieur du pouvoir judiciaire, institué par la loi organique 100.13, veille à l'indépendance de la justice et au statut des magistrats, régi par la loi organique 106.13." }
+    },
+    ar: {
+      title: "حالة عملية — المتقاضي بلا موارد",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "صدر حكم ابتدائي في نزاع مدني. وتريد الجهة المحكوم عليها استئنافه. أما الجهة الأخرى، وهي بلا موارد، فطلبت المساعدة القضائية للدفاع عن نفسها.",
+      quiz: [
+        { q: "ما ترتيب المحاكم ؟", o: ["المحكمة الابتدائية، محكمة الاستئناف، محكمة النقض", "الاستئناف، الابتدائي، النقض", "النقض، الاستئناف، الابتدائي", "الابتدائي، النقض، الاستئناف"], a: 0, e: "الابتدائي، ثم الاستئناف، ثم النقض." },
+        { q: "تُمنح المساعدة القضائية :", o: ["لمن لا تكفي موارده", "لكل المتقاضين", "للشركات وحدها", "للموظفين فقط"], a: 0, e: "تُمنح لمن تكون موارده غير كافية." }
+      ],
+      open: { q: "بيّن المسار الإجرائي ودور المجلس الأعلى للسلطة القضائية.", a: "يصدر الحكم عن المحكمة الابتدائية، وللجهة المحكوم عليها الاستئناف أمام محكمة الاستئناف، ولا تنظر محكمة النقض إلا في القانون. ولمن لا تكفي موارده طلب المساعدة القضائية. والمجلس الأعلى للسلطة القضائية، المحدث بالقانون التنظيمي 100.13، يسهر على استقلال القضاء وعلى النظام الأساسي للقضاة المنظم بالقانون التنظيمي 106.13." }
+    }
+  },
+  10: {
+    fr: {
+      title: "Cas pratique — Trois semaines avant l'écrit",
+      lead: "Lisez les faits, puis répondez aux trois questions.",
+      video: null,
+      facts: "À trois semaines de l'épreuve écrite, un candidat n'a révisé que deux matières sur les dix et n'a rédigé aucun sujet. Il dispose de quinze heures par semaine.",
+      quiz: [
+        { q: "Quelle est la méthode en trois temps ?", o: ["Lire la carte, résumer en fiches, s'exercer et corriger", "Lire, relire, attendre", "Copier, mémoriser, oublier", "Regarder, écouter, discuter"], a: 0, e: "Lire la carte, résumer en fiches, puis s'exercer et corriger chaque erreur." },
+        { q: "Quelle structure pour la réponse ?", o: ["Introduction, développement structuré, conclusion", "Un paragraphe unique", "Une liste de textes", "Un résumé sans plan"], a: 0, e: "Introduction, développement structuré, conclusion." }
+      ],
+      open: { q: "Proposez un plan pour les trois semaines restantes.", a: "Il faut d'abord lire la carte des dix unités pour situer les matières à fort coefficient, puis construire une fiche par unité en trois passages : lire, résumer, s'exercer. Les quinze heures hebdomadaires se répartissent entre les matières à fort coefficient en priorité et un sujet corrigé par semaine, en reprenant chaque erreur. La dernière semaine est consacrée aux révisions des fiches et à un sujet complet en temps limité." }
+    },
+    ar: {
+      title: "حالة عملية — ثلاثة أسابيع قبل الكتابي",
+      lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
+      video: null,
+      facts: "قبل ثلاثة أسابيع من الاختبار الكتابي، لم يراجع المترشح سوى مادتين من عشر، ولم ينجز أي موضوع. وله خمس عشرة ساعة في الأسبوع.",
+      quiz: [
+        { q: "ما المنهجية في ثلاث مراحل ؟", o: ["قراءة الخريطة، التلخيص في بطاقات، التدرب والتصحيح", "القراءة، إعادة القراءة، الانتظار", "النسخ، الحفظ، النسيان", "المشاهدة، الاستماع، المناقشة"], a: 0, e: "قراءة الخريطة، ثم التلخيص في بطاقات، ثم التدرب وتصحيح كل خطأ." },
+        { q: "ما بنية الجواب ؟", o: ["مقدمة، عرض منظم، خاتمة", "فقرة واحدة", "قائمة نصوص", "ملخص بلا خطة"], a: 0, e: "مقدمة، عرض منظم، خاتمة." }
+      ],
+      open: { q: "اقترح خطة للأسابيع الثلاثة المتبقية.", a: "يبدأ بقراءة خريطة الوحدات العشر لتحديد المواد ذات المعامل المرتفع، ثم يبني بطاقة لكل وحدة في ثلاث مراحل: القراءة، والتلخيص، والتدرب. وتُوزع خمس عشرة ساعة أسبوعياً بين المواد ذات المعامل المرتفع أولاً، مع موضوع مصحح كل أسبوع مع تصحيح كل خطأ. ويُخصص الأسبوع الأخير لمراجعة البطاقات وإنجاز موضوع كامل في وقت محدد." }
+    }
   }
 };
 
