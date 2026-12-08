@@ -1,3 +1,30 @@
+const CASES = {
+  1: {
+    fr: {
+      title: "Cas pratique — L'arrosoir qui tombe",
+      lead: "Regardez la vidéo, puis répondez aux trois questions.",
+      video: "cas-1.mp4",
+      facts: "Un locataire du deuxième étage pose un pot de fleurs lourd sur le rebord du balcon. Par une nuit de tempête, le pot tombe sur une voiture en stationnement et la vitre se brise ; un éclat blesse l'épaule d'une passante. Le bail contient une clause : le locataire n'est pas responsable des dommages causés aux tiers.",
+      quiz: [
+        { q: "Quels sont les quatre éléments exigés par l'article 77 ?", o: ["Fait, illicéité, dommage, lien de causalité", "Fait, intention, dommage, assurance", "Faute, préjudice, contrat, mise en demeure", "Fait, victime, juge, expert"], a: 0, e: "Fait d'une personne discernante, fait illicite, dommage matériel ou moral, lien de causalité direct." },
+        { q: "La clause du bail peut-elle écarter la responsabilité du locataire ?", o: ["Oui, elle est valable entre les parties", "Non, toute clause contraire à l'article 77 est sans effet", "Oui, si elle est écrite et signée", "Seulement si le bailleur l'accepte"], a: 1, e: "L'article 77 in fine déclare sans effet toute clause contraire." }
+      ],
+      open: { q: "Rédigez la qualification : qui répond du pot, et sur quel fondement ?", a: "Le locataire qui a posé le pot et le contrôle en est le gardien au sens de l'article 88 : la garde est une autorité de fait faite d'usage, de direction et de contrôle, et elle ne coïncide pas forcément avec la propriété. Sa responsabilité est engagée sur le fondement des articles 77 et 78 : fait, illicéité, dommage et lien de causalité sont réunis, et la clause du bail est sans effet à l'égard de la victime." }
+    },
+    ar: {
+      title: "حالة عملية — الأصيص الذي سقط",
+      lead: "شاهد الفيديو، ثم أجب عن الأسئلة الثلاثة.",
+      video: "cas-1.mp4",
+      facts: "مكترٍ في الطابق الثاني وضع أصيصاً ثقيلاً على حافة الشرفة. في ليلة عاصفة سقط الأصيص على سيارة متوقفة فتحطم زجاجها، وجرح شظيٌّ كتف امرأة كانت تمرّ. وفي عقد الكراء بندٌ ينص على أن المكتري غير مسؤول عن الأضرار اللاحقة بالغير.",
+      quiz: [
+        { q: "ما العناصر الأربعة التي يشترطها الفصل 77 ؟", o: ["فعل، عدم مشروعية، ضرر، علاقة سببية", "فعل، قصد، ضرر، تأمين", "خطأ، تعويض، عقد، إنذار", "فعل، ضحية، قاض، خبير"], a: 0, e: "فعل صادر عن شخص مميز، وغير مشروع، وضرر مادي أو معنوي، وعلاقة سببية مباشرة." },
+        { q: "هل يمكن لبند الكراء أن يعفي المكتري من المسؤولية ؟", o: ["نعم، صحيح بين الطرفين", "لا، كل بند يخالف الفصل 77 عديم الأثر", "نعم، إذا كان مكتوباً وموقّعاً", "فقط إذا قبله المالك"], a: 1, e: "الفصل 77 في فقرته الأخيرة يقرر أن كل بند مخالف عديم الأثر." }
+      ],
+      open: { q: "حرّر التأهيل: من يسأل عن الأصيص، وعلى أي أساس ؟", a: "المكتري الذي وضع الأصيص ويسيطر عليه هو الحارس بمفهوم الفصل 88: الحراسة سلطة فعلية قوامها الاستعمال والتوجيه والرقابة، ولا تتطابق بالضرورة مع الملكية. ومسؤوليته قائمة على أساس الفصلين 77 و78: الفعل وعدم المشروعية والضرر والعلاقة السببية متوفرة، والبند التعاقدي عديم الأثر في مواجهة الضحية." }
+    }
+  }
+};
+
 const UNITS=[
 {id:1,
  fr:{short:"Droit civil",title:"Unité 1 — Droit civil",cards:[
