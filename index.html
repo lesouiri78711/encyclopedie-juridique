@@ -227,8 +227,8 @@ function renderUnit(){
   document.getElementById('toQuiz').onclick=()=>{scored=false;qi=0;answers=[];go('quiz')};
   const cb=document.getElementById('casBtn');
   const has=!!(typeof CASES!=='undefined'&&CASES[u.id]);
-  cb.style.display=(has&&S.done[u.id])?'block':'none';
-  cb.textContent=(lang==='ar'?'شاهد الحالة العملية':'Voir le cas pratique');
+  cb.style.display=has?'block':'none';
+  cb.textContent=(lang==='ar'?'مشاهدة الحالة العملية (اختياري)':'Voir le cas pratique (facultatif)');
 }
 function caseData(){return (typeof CASES!=='undefined'&&CASES[curUnit])?CASES[curUnit]:null}
 function openCase(){if(!caseData())return;go('cas')}
