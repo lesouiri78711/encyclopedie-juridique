@@ -96,7 +96,17 @@ svg.map{width:100%;height:auto;display:block;background:transparent}
     <div class="bar"><i id="unitBar"></i></div>
     <div id="cards"></div>
     <button class="btn" id="toQuiz"></button>
+    <button class="btn ghost" id="casBtn" style="display:none" onclick="openCase()"></button>
     <button class="btn ghost" onclick="go('map')" data-back></button>
+  </section>
+
+  <section id="s-cas" class="screen">
+    <p class="crumb" id="crumbCas"></p>
+    <h2 id="casTitle"></h2>
+    <video id="casVideo" controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#000;display:block"></video>
+    <div class="card" style="margin-top:12px"><p id="casFacts"></p></div>
+    <div id="casQuiz"></div>
+    <button class="btn ghost" onclick="go('unit')" id="casBack"></button>
   </section>
 
   <section id="s-quiz" class="screen">
@@ -161,7 +171,7 @@ function setLang(l){lang=l;S.lang=l;save();document.documentElement.lang=l;docum
 function go(s){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('on'));
   document.getElementById('s-'+s).classList.add('on');
   document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===s));
-  if(s==='map')drawMap(); if(s==='unit')renderUnit(); if(s==='quiz')renderQuiz(); if(s==='stats')renderStats(); window.scrollTo({top:0})}
+  if(s==='map')drawMap(); if(s==='unit')renderUnit(); if(s==='cas')renderCase(); if(s==='quiz')renderQuiz(); if(s==='stats')renderStats(); window.scrollTo({top:0})}
 function unitById(id){return UNITS.find(u=>u.id===id)}
 function isUnlocked(id){return id===1||!!S.done[id-1]}
 function localize(o){return o[lang]||o.fr}
@@ -215,7 +225,44 @@ function renderUnit(){
     '</div></div>').join('');
   document.getElementById('toQuiz').textContent=S.done[u.id]?t('retry'):t('start');
   document.getElementById('toQuiz').onclick=()=>{scored=false;qi=0;answers=[];go('quiz')};
+  const cb=document.getElementById('casBtn');
+  const has=!!(typeof CASES!=='undefined'&&CASES[u.id]);
+  cb.style.display=(has&&S.done[u.id])?'block':'none';
+  cb.textContent=(lang==='ar'?'شاهد الحالة العملية':'Voir le cas pratique');
 }
+function caseData(){return (typeof CASES!=='undefined'&&CASES[curUnit])?CASES[curUnit]:null}
+function openCase(){if(!caseData())return;go('cas')}
+function renderCase(){
+  const c=caseData();if(!c){go('map');return}
+  const C=localize(c);
+  document.getElementById('crumbCas').textContent=(lang==='ar'?'حالة عملية ':'Cas pratique ')+curUnit;
+  document.getElementById('casTitle').textContent=C.title;
+  document.getElementById('casVideo').setAttribute('src',C.video);
+  document.getElementById('casFacts').textContent=C.facts;
+  document.getElementById('casBack').textContent=t('backUnit');
+  let h='';
+  C.quiz.forEach((q,i)=>{
+    h+='<div class="card"><h3>'+q.q+'</h3>';
+    q.o.forEach((o,j)=>{h+='<button class="opt" onclick="caseAnswer('+i+','+j+',this)">'+o+'</button>'});
+    h+='<p id="cex'+i+'" style="display:none;margin:6px 0 0;font-size:12.5px;line-height:1.6;color:#2e7d5b"></p></div>';
+  });
+  h+='<div class="card"><h3>'+C.open.q+'</h3>'+
+     '<p class="crumb" style="margin:6px 0 8px">'+(lang==='ar'?'اكتب جوابك ثم قارنه بالتصحيح.':'Rédigez votre réponse, puis comparez au corrigé.')+'</p>'+
+     '<textarea id="casOpen" rows="4" style="width:100%;border:1px solid #dfe5ea;border-radius:10px;padding:10px;font:inherit;font-size:13px"></textarea>'+
+     '<button class="btn ghost" style="margin-top:10px" onclick="showModel()">'+(lang==='ar'?'إظهار التصحيح':'Afficher le corrigé')+'</button>'+
+     '<div id="casModel" style="display:none;margin-top:10px;font-size:13px;line-height:1.75"></div></div>';
+  document.getElementById('casQuiz').innerHTML=h;
+}
+function caseAnswer(i,j,el){
+  const C=localize(caseData());const q=C.quiz[i];
+  const box=el.parentNode;
+  box.querySelectorAll('.opt').forEach(b=>{b.disabled=true});
+  el.classList.add(j===q.a?'ok':'ko');
+  if(j!==q.a)box.querySelectorAll('.opt')[q.a].classList.add('ok');
+  const ex=document.getElementById('cex'+i);ex.style.display='block';ex.textContent=q.e||'';
+}
+function showModel(){const C=localize(caseData());const d=document.getElementById('casModel');d.textContent=C.open.a;d.style.display='block'}
+
 function renderQuiz(){
   const u=unitById(curUnit||1);const L=localize(u);
   document.getElementById('crumbQuiz').textContent=(lang==='ar'?'اختبار الوحدة ':'Quiz de l’unité ')+u.id;
