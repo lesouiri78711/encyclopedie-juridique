@@ -68,6 +68,8 @@ svg.map{width:100%;height:auto;display:block;background:transparent}
 .flip .tag{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .flip .hint{font-size:10.5px;color:var(--steel);margin-top:12px;opacity:.85}
 </style>
+<script data-goatcounter="https://lesouiri78711.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header>
@@ -295,7 +297,8 @@ function renderResult(u,L){
   const pass=pct>=75;
   if(!scored){S.scores[u.id]=Math.max(S.scores[u.id]||0,pct);
     if(pass){S.done[u.id]=true;S.xp+=25}
-    S.last=new Date().toISOString().slice(0,10);scored=true;save()}
+    S.last=new Date().toISOString().slice(0,10);scored=true;save()
+    try{if(window.goatcounter&&goatcounter.count){goatcounter.count({path:'quiz-u'+u.id+(pass?'-reussi':'-echec'),event:true,title:'Quiz '+u.id+(pass?' réussi':' échec')})}}catch(e){} }
   document.getElementById('quizBar').style.width='100%';
   document.getElementById('qbox').innerHTML='<div class="card center"><div class="big">'+pct+'%</div><p>'+(pass?t('passed'):t('failed'))+'</p></div>';
   document.getElementById('qfeed').innerHTML='';
