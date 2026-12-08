@@ -103,6 +103,7 @@ svg.map{width:100%;height:auto;display:block;background:transparent}
   <section id="s-cas" class="screen">
     <p class="crumb" id="crumbCas"></p>
     <h2 id="casTitle"></h2>
+    <p class="lead" id="casLead"></p>
     <video id="casVideo" controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#000;display:block"></video>
     <div class="card" style="margin-top:12px"><p id="casFacts"></p></div>
     <div id="casQuiz"></div>
@@ -237,7 +238,9 @@ function renderCase(){
   const C=localize(c);
   document.getElementById('crumbCas').textContent=(lang==='ar'?'حالة عملية ':'Cas pratique ')+curUnit;
   document.getElementById('casTitle').textContent=C.title;
-  document.getElementById('casVideo').setAttribute('src',C.video);
+  document.getElementById('casLead').textContent=C.lead||'';
+  const v=document.getElementById('casVideo');
+  if(C.video){v.style.display='block';v.setAttribute('src',C.video)}else{v.style.display='none';v.removeAttribute('src')}
   document.getElementById('casFacts').textContent=C.facts;
   document.getElementById('casBack').textContent=t('backUnit');
   let h='';
