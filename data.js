@@ -27,7 +27,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — La riposte du gardien",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-2.mp4",
       facts: "Un gardien de nuit surprend un homme en train de forcer la porte d'un magasin. Il le maîtrise au sol, puis lui porte deux coups alors que l'homme ne menace plus personne et cherche à fuir. Le parquet est saisi.",
       quiz: [
         { q: "Quels sont les trois éléments de l'infraction ?", o: ["Légal, matériel, moral", "Légal, intentionnel, contractuel", "Matériel, financier, moral", "Légal, matériel, administratif"], a: 0, e: "Aucune infraction sans texte, sans acte matériel et sans élément moral." },
@@ -38,7 +38,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — ردّ فعل الحارس",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-2.mp4",
       facts: "فاجأ حارس ليلي رجلاً يحاول كسر باب متجر. أوقعه أرضاً، ثم سدّد إليه ضربتين بعد أن توقف عن تهديد أي شخص وحاول الفرار. وأُبلغت النيابة العامة.",
       quiz: [
         { q: "ما العناصر الثلاثة للجريمة ؟", o: ["شرعي، مادي، معنوي", "شرعي، قصدي، تعاقدي", "مادي، مالي، معنوي", "شرعي، مادي، إداري"], a: 0, e: "لا جريمة بلا نص، ولا بلا فعل مادي، ولا بلا عنصر معنوي." },
