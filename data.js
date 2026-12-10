@@ -1,7 +1,7 @@
 const CASES = {
   1: {
     fr: {
-      title: "Cas pratique — L'arrosoir qui tombe",
+      title: "Cas pratique — Le pot de fleurs qui tombe",
       lead: "Regardez la vidéo, puis répondez aux trois questions.",
       video: "cas-1.mp4",
       facts: "Un locataire du deuxième étage pose un pot de fleurs lourd sur le rebord du balcon. Par une nuit de tempête, le pot tombe sur une voiture en stationnement et la vitre se brise ; un éclat blesse l'épaule d'une passante. Le bail contient une clause : le locataire n'est pas responsable des dommages causés aux tiers.",
