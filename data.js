@@ -147,7 +147,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — La pension impayée",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-7.mp4",
       facts: "Après un divorce, la garde de deux enfants est confiée à la mère. Le père, qui vit à l'étranger, cesse de verser la pension alimentaire pendant huit mois, tout en refusant de communiquer ses revenus.",
       quiz: [
         { q: "Quel texte régit le Code de la famille ?", o: ["La loi 70.03, promulguée par dahir du 3 février 2004", "La loi 65.99", "La loi 17.99", "La loi 100.13"], a: 0, e: "Le Code de la famille est la loi 70.03, promulguée par dahir du 3 février 2004." },
@@ -158,7 +158,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — النفقة غير المؤداة",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-7.mp4",
       facts: "بعد الطلاق، أُسندت حضانة طفلين إلى الأم. وتوقف الأب المقيم بالخارج عن أداء النفقة ثمانية أشهر، مع رفضه التصريح بمداخيله.",
       quiz: [
         { q: "أي نص ينظم مدونة الأسرة ؟", o: ["القانون 70.03 الصادر بظهير 3 فبراير 2004", "القانون 65.99", "القانون 17.99", "القانون 100.13"], a: 0, e: "مدونة الأسرة هي القانون 70.03 الصادر بظهير 3 فبراير 2004." },
