@@ -123,7 +123,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — Le fonds cédé",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-6.mp4",
       facts: "Un commerçant cède son fonds : matériel, enseigne, bail et clientèle. Le repreneur poursuit l'activité sous la même enseigne. Six mois plus tard, des créanciers réclament des factures impayées et le repreneur cesse tout paiement.",
       quiz: [
         { q: "Qu'est-ce qui caractérise le commerçant ?", o: ["Des actes de commerce habituels, en son nom et pour son compte", "La possession d'un local", "L'inscription à la taxe professionnelle", "Un contrat de travail"], a: 0, e: "Le commerçant exerce des actes de commerce à titre habituel, en son nom et pour son compte." },
@@ -134,7 +134,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — المتجر المحال",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-6.mp4",
       facts: "أحال تاجر متجره: العتاد والاسم التجاري والكراء والزبناء. وواصل المحال إليه النشاط تحت الاسم نفسه. وبعد ستة أشهر، طالب دائنون بفواتير غير مؤداة، ثم توقف المحال إليه عن كل أداء.",
       quiz: [
         { q: "ما الذي يُميّز التاجر ؟", o: ["ممارسة أعمال تجارية على سبيل الاعتياد باسمه ولحسابه", "حيازة محل", "التسجيل في الضريبة المهنية", "عقد شغل"], a: 0, e: "التاجر يمارس أعمالاً تجارية على سبيل الاعتياد، باسمه ولحسابه." },
