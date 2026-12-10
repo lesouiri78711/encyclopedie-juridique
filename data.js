@@ -51,7 +51,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — L'enveloppe du caissier",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-3.mp4",
       facts: "Un client remet au caissier une enveloppe contenant de l'argent pour la déposer en caisse. Le caissier la glisse dans sa poche et disparaît. Dans un autre dossier, un passant arrache un sac à une femme et s'enfuit.",
       quiz: [
         { q: "Lequel des deux faits constitue un vol ?", o: ["L'enveloppe du caissier", "L'arrachage du sac", "Les deux", "Aucun des deux"], a: 1, e: "Le vol suppose une soustraction ; l'enveloppe suppose une remise préalable." },
@@ -62,7 +62,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — ظرف الصندوق",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-3.mp4",
       facts: "سلّم زبون إلى أمين الصندوق ظرفاً فيه مال ليودعه في الصندوق، فوضعه في جيبه واختفى. وفي ملف آخر، خطف عابر حقيبة من امرأة ولاذ بالفرار.",
       quiz: [
         { q: "أي الواقعتين تُعدّ سرقة ؟", o: ["ظرف أمين الصندوق", "خطف الحقيبة", "كلتاهما", "لا واحدة منهما"], a: 1, e: "السرقة تقتضي انتزاع الشيء؛ والظرف يقتضي تسليماً مسبقاً." },
