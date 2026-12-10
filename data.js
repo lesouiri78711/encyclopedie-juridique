@@ -75,7 +75,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — La plainte et l'enquête",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-4.mp4",
       facts: "Une femme dépose plainte après des violences. Les enquêteurs, sous la direction du parquet, constatent les lésions et recueillent les témoignages. La victime veut aussi obtenir réparation de son préjudice.",
       quiz: [
         { q: "Qui met en mouvement l'action publique ?", o: ["La victime seule", "Le ministère public", "La police judiciaire", "Le juge d'instruction seul"], a: 1, e: "L'action publique est mise en mouvement par le ministère public ; la victime peut se constituer partie civile." },
@@ -86,7 +86,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — الشكاية والبحث",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-4.mp4",
       facts: "تقدّمت امرأة بشكاية بعد تعرضها للعنف. وأثبت رجال البحث، تحت إشراف النيابة العامة، الإصابات وجمعوا الشهادات. وتريد الضحية أيضاً التعويض عن ضررها.",
       quiz: [
         { q: "من يحرّك الدعوى العمومية ؟", o: ["الضحية وحدها", "النيابة العامة", "الشرطة القضائية", "قاضي التحقيق وحده"], a: 1, e: "النيابة العامة تحرّك الدعوى العمومية، وللضحية أن تنتصب طرفاً مدنياً." },
