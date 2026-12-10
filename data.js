@@ -195,7 +195,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — Le justiciable sans ressources",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-9.mp4",
       facts: "Un litige civil est jugé en première instance. La partie qui perd veut interjeter appel. L'autre partie, sans ressources, demande l'aide juridictionnelle pour se défendre.",
       quiz: [
         { q: "Quel est l'ordre des juridictions ?", o: ["Tribunal de première instance, cour d'appel, Cour de cassation", "Cour d'appel, tribunal, cassation", "Cassation, appel, première instance", "Tribunal, cassation, appel"], a: 0, e: "Première instance, puis appel, puis cassation." },
@@ -206,7 +206,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — المتقاضي بلا موارد",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-9.mp4",
       facts: "صدر حكم ابتدائي في نزاع مدني. وتريد الجهة المحكوم عليها استئنافه. أما الجهة الأخرى، وهي بلا موارد، فطلبت المساعدة القضائية للدفاع عن نفسها.",
       quiz: [
         { q: "ما ترتيب المحاكم ؟", o: ["المحكمة الابتدائية، محكمة الاستئناف، محكمة النقض", "الاستئناف، الابتدائي، النقض", "النقض، الاستئناف، الابتدائي", "الابتدائي، النقض، الاستئناف"], a: 0, e: "الابتدائي، ثم الاستئناف، ثم النقض." },
