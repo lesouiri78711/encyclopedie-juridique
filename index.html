@@ -147,7 +147,7 @@ svg.map{width:100%;height:auto;display:block;background:transparent}
 <script>
 const LS='encyclo_v1';
 let S=JSON.parse(localStorage.getItem(LS)||'{"lang":"ar","done":{},"scores":{},"xp":0,"last":null}');
-let lang=S.lang||'ar', curUnit=1, qi=0, answers=[], locked=false, scored=false;
+let lang=S.lang||'ar', curUnit=1, qi=0, answers=[], locked=false, scored=false, quizUnit=0;
 const T={
  fr:{appTitle:"Encyclopédie juridique visuelle",appSub:"Concours d'attaché de justice · Maroc",
    map:"Carte des dix unités",hint:"Touchez une unité pour ouvrir ses fiches, puis passez le quiz pour la valider.",
@@ -192,7 +192,12 @@ function renderAll(){document.getElementById('appTitle').textContent=t('appTitle
   document.getElementById('statsTitle').textContent=t('stats');document.getElementById('crumbStats').textContent=t('stats');
   document.querySelectorAll('[data-back]').forEach(b=>b.textContent=t('back'));
   drawMap();renderUnit();renderStats();
+  const on=document.querySelector('.screen.on');
+  if(on){if(on.id==='s-cas')renderCase();else if(on.id==='s-quiz')renderQuiz()}
 }
+let toastT=null;
+function toast(m){let d=document.getElementById('toast');if(!d){d=document.createElement('div');d.id='toast';d.style.cssText='position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#0d3b56;color:#fff;padding:11px 16px;border-radius:12px;font:13px system-ui,sans-serif;z-index:9999;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:84%;text-align:center;transition:opacity .4s';document.body.appendChild(d)}d.textContent=m;d.style.opacity='1';clearTimeout(toastT);toastT=setTimeout(function(){d.style.opacity='0'},2600)}
+function lockMsg(id){toast(t('locked')+(lang==='ar'?' (الوحدة '+(id-1)+')':' (unité '+(id-1)+')'))}
 function drawMap(){
   const svg=document.getElementById('mindmap');const cx=350,cy=330,R=236;
   let h='';
@@ -205,7 +210,7 @@ function drawMap(){
   UNITS.forEach((u,i)=>{
     const a=(-90+i*36)*Math.PI/180;const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
     const done=!!S.done[u.id];const lock=!isUnlocked(u.id);
-    h+='<g class="node" style="cursor:pointer" onclick="'+(lock?'':('openUnit('+u.id+')'))+'">';
+    h+='<g class="node" style="cursor:pointer" onclick="'+(lock?('lockMsg('+u.id+')'):('openUnit('+u.id+')'))+'">';
     h+='<circle cx="'+x+'" cy="'+y+'" r="26" fill="'+(done?'#2e7d5b':(lock?'#c3ccd2':'#155f86'))+'"/>';
     h+='<text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">'+(done?'✓':u.id)+'</text>';
     if(lock){h+='<g transform="translate('+(x+18)+','+(y-18)+')"><rect x="-5" y="0" width="10" height="8" rx="1.5" fill="#55636d"/><path d="M -3 0 v -3 a 3 3 0 0 1 6 0 v 3" fill="none" stroke="#55636d" stroke-width="1.8"/></g>';}
@@ -238,6 +243,7 @@ function openCase(){if(!caseData())return;go('cas')}
 function renderCase(){
   const c=caseData();if(!c){go('map');return}
   const C=localize(c);
+  document.getElementById('s-cas').setAttribute('dir',lang==='ar'?'rtl':'ltr');
   document.getElementById('crumbCas').textContent=(lang==='ar'?'حالة عملية ':'Cas pratique ')+curUnit;
   document.getElementById('casTitle').textContent=C.title;
   document.getElementById('casLead').textContent=C.lead||'';
@@ -269,6 +275,7 @@ function caseAnswer(i,j,el){
 function showModel(){const C=localize(caseData());const d=document.getElementById('casModel');d.textContent=C.open.a;d.style.display='block'}
 
 function renderQuiz(){
+  if(quizUnit!==curUnit){quizUnit=curUnit;qi=0;answers=[];scored=false;locked=false}
   const u=unitById(curUnit||1);const L=localize(u);
   document.getElementById('crumbQuiz').textContent=(lang==='ar'?'اختبار الوحدة ':'Quiz de l’unité ')+u.id;
   document.getElementById('quizTitle').textContent=L.title;
