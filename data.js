@@ -99,7 +99,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — L'accident et l'assureur",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-5.mp4",
       facts: "Un conducteur assuré au tiers provoque un accident et blesse un piéton. En vérifiant le dossier, l'assureur découvre que l'assuré avait omis de déclarer une suspension de permis. Un second accident, la même semaine, est causé par un véhicule non assuré dont le conducteur a pris la fuite.",
       quiz: [
         { q: "La victime peut-elle agir directement contre l'assureur ?", o: ["Non, seulement contre le conducteur", "Oui, dans les limites du contrat", "Seulement après jugement définitif", "Seulement si elle est assurée"], a: 1, e: "L'action directe permet à la victime d'agir contre l'assureur, dans les limites du contrat." },
@@ -110,7 +110,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — الحادثة والمؤمّن",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-5.mp4",
       facts: "تسبب سائق مؤمّن بتأمين المسؤولية المدنية في حادثة أُصيب فيها أحد المارة. وبمراجعة الملف، تبيّن للمؤمّن أن المؤمّن له لم يصرّح بتوقيف رخصة السياقة. وفي الأسبوع نفسه، وقعت حادثة أخرى بسيارة غير مؤمّنة فرّ سائقها.",
       quiz: [
         { q: "هل يمكن للضحية أن ترجع مباشرة على المؤمّن ؟", o: ["لا، على السائق فقط", "نعم، في حدود العقد", "فقط بعد حكم نهائي", "فقط إذا كانت مؤمّنة"], a: 1, e: "الدعوى المباشرة تتيح للضحية الرجوع على المؤمّن في حدود العقد." },
