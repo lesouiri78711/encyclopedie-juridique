@@ -171,7 +171,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — Le renvoi verbal",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-8.mp4",
       facts: "Un salarié de six ans d'ancienneté est renvoyé verbalement à la fin d'une dispute, sans lettre, sans délai et sans procédure. Son contrat n'avait jamais été écrit.",
       quiz: [
         { q: "Quel texte régit les relations de travail ?", o: ["La loi 65.99", "La loi 70.03", "La loi 17.99", "La loi 03.23"], a: 0, e: "Le Code du travail est la loi 65.99." },
@@ -182,7 +182,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — الطرد الشفهي",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-8.mp4",
       facts: "طُرد أجير بعد ست سنوات من الأقدمية شفهياً في نهاية خلاف، دون رسالة ولا أجل ولا مسطرة. ولم يكن عقد شغله مكتوباً قط.",
       quiz: [
         { q: "أي نص ينظم علاقات الشغل ؟", o: ["القانون 65.99", "القانون 70.03", "القانون 17.99", "القانون 03.23"], a: 0, e: "مدونة الشغل هي القانون 65.99." },
