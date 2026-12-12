@@ -219,7 +219,7 @@ const CASES = {
     fr: {
       title: "Cas pratique — Trois semaines avant l'écrit",
       lead: "Lisez les faits, puis répondez aux trois questions.",
-      video: null,
+      video: "cas-10.mp4",
       facts: "À trois semaines de l'épreuve écrite, un candidat n'a révisé que deux matières sur les dix et n'a rédigé aucun sujet. Il dispose de quinze heures par semaine.",
       quiz: [
         { q: "Quelle est la méthode en trois temps ?", o: ["Lire la carte, résumer en fiches, s'exercer et corriger", "Lire, relire, attendre", "Copier, mémoriser, oublier", "Regarder, écouter, discuter"], a: 0, e: "Lire la carte, résumer en fiches, puis s'exercer et corriger chaque erreur." },
@@ -230,7 +230,7 @@ const CASES = {
     ar: {
       title: "حالة عملية — ثلاثة أسابيع قبل الكتابي",
       lead: "اقرأ الوقائع، ثم أجب عن الأسئلة الثلاثة.",
-      video: null,
+      video: "cas-10.mp4",
       facts: "قبل ثلاثة أسابيع من الاختبار الكتابي، لم يراجع المترشح سوى مادتين من عشر، ولم ينجز أي موضوع. وله خمس عشرة ساعة في الأسبوع.",
       quiz: [
         { q: "ما المنهجية في ثلاث مراحل ؟", o: ["قراءة الخريطة، التلخيص في بطاقات، التدرب والتصحيح", "القراءة، إعادة القراءة، الانتظار", "النسخ، الحفظ، النسيان", "المشاهدة، الاستماع، المناقشة"], a: 0, e: "قراءة الخريطة، ثم التلخيص في بطاقات، ثم التدرب وتصحيح كل خطأ." },
